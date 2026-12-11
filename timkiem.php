@@ -111,6 +111,7 @@ session_start();
 						<li class="navbar-category-item">
 							<?php
 										$conn3 = mysqli_connect("localhost", "root", "", "dacs2");
+										mysqli_set_charset($conn3, 'utf8mb4');
 										$sql3 = "SELECT * From danhmuc";
 										$ketqua3 = mysqli_query($conn3,$sql3);
 										while($row3=mysqli_fetch_array($ketqua3)){
@@ -126,6 +127,7 @@ session_start();
 							<li class="navbar-category-item">
 							<?php
 										$conn3 = mysqli_connect("localhost", "root", "", "dacs2");
+										mysqli_set_charset($conn3, 'utf8mb4');
 										$sql3 = "SELECT * From danhmuc";
 										$ketqua3 = mysqli_query($conn3,$sql3);
 										while($row3=mysqli_fetch_array($ketqua3)){
@@ -211,6 +213,7 @@ session_start();
 							<li class="navbar-category-item">
 							<?php
 										$conn3 = mysqli_connect("localhost", "root", "", "dacs2");
+										mysqli_set_charset($conn3, 'utf8mb4');
 										$sql3 = "SELECT * From danhmuc";
 										$ketqua3 = mysqli_query($conn3,$sql3);
 										while($row3=mysqli_fetch_array($ketqua3)){
@@ -263,6 +266,7 @@ session_start();
                         if (is_string($term) && trim($term) !== '' && strlen($term) <= 400) {
                             require_once __DIR__ . '/catalog_search.php';
 							$conn = mysqli_connect("localhost", "root", "", "dacs2");
+							mysqli_set_charset($conn, 'utf8mb4');
 							$ketqua = findProductsByTitle($conn, trim($term));
                             if ($ketqua->num_rows === 0) {
                                 echo '<p role="status">Không tìm thấy sản phẩm phù hợp.</p>';
